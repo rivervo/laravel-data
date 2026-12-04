@@ -16,7 +16,7 @@
 - [Collections](#collections)
 - [Testing](#testing)
 - [Differences from PHP](#differences-from-php)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [License](#license)
 
 ## Installation
@@ -174,7 +174,7 @@ cargo test --all-features
 - A request partial must be listed in `allowed_request_*` exactly as requested (or `*`). PHP also checks a nested partial against the nested data class's own allowed list.
 - Outside `to_array`, `to_value` and responses (plain `serde_json::to_string`), a lazy property that isn't included by default serializes as `null`.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - Paginated collections with `links` and `meta`, and `CursorPaginatedDataCollection`.
 - `Lazy::whenLoaded` (relations), `Lazy::inertia` and `Lazy::closure`, and auto lazy.
