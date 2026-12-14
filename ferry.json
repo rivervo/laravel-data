@@ -1,0 +1,23 @@
+{
+  "ports": "spatie/laravel-data",
+  "parity": "early",
+  "missing": [
+    "Paginated data collections with links and meta",
+    "Cursor-paginated data collections",
+    "Lazy::whenLoaded for relations",
+    "Lazy::inertia and Lazy::closure",
+    "Auto lazy properties",
+    "Computed properties",
+    "Casts",
+    "Transformers",
+    "Validation rule inferring",
+    "Validation attributes",
+    "validateAndCreate",
+    "Magic from* creation methods",
+    "Injected property values (from route parameters, auth user, container)",
+    "Data factories",
+    "TypeScript generation",
+    "make:data command",
+    "Allowed request partials checked per nested data class"
+  ]
+}
